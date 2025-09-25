@@ -1,0 +1,35 @@
+{
+  "name": "vscode-stale-custom-editor-error",
+  "displayName": "vscode-stale-custom-editor-error",
+  "description": "",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [{
+      "command": "vscode-stale-custom-editor-error.helloWorld",
+      "title": "Hello World"
+    }],
+    "customEditors": [
+        {
+            "viewType": "helloEditor",
+            "displayName": "Hello",
+            "selector": [
+                {
+                    "filenamePattern": "*.hello"
+                }
+            ]
+        }
+    ]
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.104.0",
+    "@types/node": "20.x"
+  }
+}
